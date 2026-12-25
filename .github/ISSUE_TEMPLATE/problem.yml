@@ -1,0 +1,29 @@
+name: Problem
+description: Something in SGE does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do, and what happened?
+      placeholder: |
+        1. New project from the template Racing Game
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: system
+    attributes:
+      label: Your computer
+      description: The text that "Copy system information" in the window About gives you
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Logs are in %LOCALAPPDATA%\SGE\Logs. They can contain names of your folders; remove what you do not want to show.
