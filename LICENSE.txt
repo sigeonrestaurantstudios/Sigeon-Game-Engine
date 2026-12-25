@@ -1,0 +1,33 @@
+SIGEON GAME ENGINE - LICENCE FOR USERS
+
+Copyright (c) 2026 Sigeon. All rights reserved.
+
+"SGE" means the Sigeon Game Engine as published by Sigeon: its programs, libraries, archives, templates, texts and pictures.
+By using SGE you accept these terms.
+
+1. What you may do
+   a) Use SGE free of charge, for private, educational and commercial work, on as many computers as you like.
+   b) Make games and other works with SGE, and publish, give away or sell them. They belong to you. Sigeon asks for no share
+      of what they earn.
+   c) Pass on, as part of a finished game, every file that "Build & Export" puts into the folder of that game.
+   d) Use and change the project templates, the example plugin, the code samples in the guides and the header files in
+      SDK/Include in your own projects and plugins, and publish the results.
+
+2. What you may not do
+   a) Change SGE itself: its programs, its libraries, or its archive SGE.sgepak.
+   b) Take SGE apart, decompile it, decrypt it or extract its internal files, except where the law gives you this right and
+      it cannot be excluded by a contract.
+   c) Publish, sell, rent or pass on SGE or parts of it, apart from section 1. Give other people the address of the official
+      download instead.
+   d) Remove notices about copyright, or present SGE as your own work.
+
+3. Components of other people
+   SGE contains components under licences of their own, listed in ThirdPartyNotices.txt. For these components those licences
+   apply, and nothing in this text limits the rights they give you.
+
+4. No warranty
+   SGE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO THE EXTENT THE LAW ALLOWS, SIGEON IS NOT
+   LIABLE FOR ANY DAMAGE THAT COMES FROM USING SGE OR FROM NOT BEING ABLE TO USE IT. KEEP COPIES OF YOUR PROJECTS.
+
+5. End
+   These rights end when you break these terms. Games that you published before may stay published.
